@@ -1,0 +1,14 @@
+{
+  "name": "express-tasks-api",
+  "version": "1.0.0",
+  "description": "The same Tasks API, rewritten with Express instead of the raw http module.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "license": "MIT"
+}
