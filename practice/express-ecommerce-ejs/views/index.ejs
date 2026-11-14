@@ -1,0 +1,16 @@
+<div class="hero">
+  <h1>Welcome to Shoply</h1>
+  <p>Everyday things, made a little nicer.</p>
+</div>
+
+<div class="product-grid">
+  <% products.forEach(function (product) { %>
+    <div class="product-card">
+      <span class="icon"><%= product.icon %></span>
+      <h3><%= product.name %></h3>
+      <p class="price">$<%= product.price.toFixed(2) %></p>
+      <a class="view-btn" href="/products/<%= product.id %>">View Details</a>
+      <button class="add-to-cart-btn" onclick="addToCart(<%= product.id %>)">Add to Cart</button>
+    </div>
+  <% }); %>
+</div>

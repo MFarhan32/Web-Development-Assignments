@@ -1,0 +1,24 @@
+<h1>Your Cart</h1>
+<div id="cart-items"></div>
+<div class="cart-summary">
+  <span>Total:</span>
+  <span id="cart-total">$0.00</span>
+</div>
+<p style="text-align: right; margin-top: 1rem;">
+  <button class="checkout-btn" onclick="checkout()">Checkout</button>
+</p>
+
+<script>
+  // The cart's ITEMS (id + qty) live in the browser's localStorage, but the
+  // product NAMES/PRICES still come from the server's one source of truth --
+  // injected here as JSON instead of being duplicated into a second,
+  // hand-maintained client-side array like the static site's js/products.js.
+  const PRODUCTS = <%- JSON.stringify(products) %>;
+  // Wrapped in an anonymous function, not passed directly: this script runs
+  // before layout.ejs's closing <script src="/js/cart.js"> tag, so
+  // renderCartPage doesn't exist yet AT THIS LINE -- wrapping defers looking
+  // it up until the event actually fires, by which point cart.js has loaded.
+  document.addEventListener("DOMContentLoaded", function () {
+    renderCartPage();
+  });
+</script>
