@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Layers Menu | Online Shopping</title>
+    <link rel="icon" type="image/png" href="./images/titlelogo.jpg" />
+    <link href="./css/output.css" rel="stylesheet" />
+  </head>
+  <body class="body-class">
+    <%- include ('partials/mainHeader') %>
+
+    <section id="advertisement-section" id="advertisement">
+      <div id="advertisement-box">
+        <div class="sign-images">
+          <img src="./images/lessThan.svg" alt="Less Than sign" />
+        </div>
+        <div id="adver-img-div">
+          <img
+            id="adver-img"
+            src="./images/cakes.png"
+            alt="Advertisement Image"
+          />
+        </div>
+        <div class="sign-images">
+          <img src="./images/greaterThan.svg" alt="Greater than sign" />
+        </div>
+      </div>
+    </section>
+
+    <section id="sticky-section">
+      <div id="category">
+        <span class="category-span">Cakes</span>
+        <span class="category-span">Sundae</span>
+        <span class="category-span">Cookies</span>
+      </div>
+    </section>
+
+    <% sections.forEach(section => { %>
+
+        <%- include('./partials/product-section', { section }) %>
+
+      <% }) %>
+
+    <%- include ('partials/footer') %>
+  </body>
+</html>

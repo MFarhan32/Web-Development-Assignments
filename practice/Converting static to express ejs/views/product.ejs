@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="/css/output.css" rel="stylesheet" />
+    <title>Product Page</title>
+    <link rel="icon" type="image/png" href="/images/titlelogo.jpg" />
+  </head>
+  <body class="body-class">
+   
+    <%- include ('partials/productHeader') %>
+
+    <main>
+      <div class="product-container">
+        <div class="product-image">
+          <img src="/images/<%= product.image %>" alt="<%= product.name %>" />
+        </div>
+        <div class="pro-details">
+          <h2 class="cart-h2"><%= product.name %></h2>
+
+          <h3 class="cart-h3">Rs. <%= product.price.toLocaleString() %>.00</h3>
+
+          <p class="cart-p"><%= product.description %></p>
+
+          <div class="instruction">
+            <div class="instruction-box">Instructions</div>
+            <div class="textBoxDiv">
+              <textarea
+                name="instructionText"
+                id="instructionText"
+                placeholder="Any special Request?"
+                class="instructionText"
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="lower-cart">
+            <div class="add-remove-div">
+              <button class="button-add-remove">-</button>
+              <input
+                class="items-number"
+                type="number"
+                min="0"
+                value="1"
+                name=""
+                id=""
+              />
+              <button class="button-add-remove">+</button>
+            </div>
+
+            <div class="price-button">
+              <div class="total-price">Rs. 0.00</div>
+              <div class="cart-button">Add to Cart</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <%- include ('partials/footer') %>
+
+  </body>
+</html>
