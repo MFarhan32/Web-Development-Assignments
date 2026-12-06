@@ -19,6 +19,10 @@ app.get("/", (req, res) => {
   res.render("index", { title: "My Tasks", tasks });
 });
 
+app.get("/login", (req, res) => {
+  res.render("index",{ title: "My Tasks", tasks });
+});
+
 app.post("/tasks", (req, res) => {
   const title = (req.body.title || "").trim();
   if (title) {

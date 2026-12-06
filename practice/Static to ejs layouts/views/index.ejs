@@ -1,0 +1,31 @@
+<section id="advertisement-section" id="advertisement">
+      <div id="advertisement-box">
+        <div class="sign-images">
+          <img src="./images/lessThan.svg" alt="Less Than sign" />
+        </div>
+        <div id="adver-img-div">
+          <img
+            id="adver-img"
+            src="./images/cakes.png"
+            alt="Advertisement Image"
+          />
+        </div>
+        <div class="sign-images">
+          <img src="./images/greaterThan.svg" alt="Greater than sign" />
+        </div>
+      </div>
+  </section>
+
+<section id="sticky-section">
+  <div id="category">
+    <span class="category-span">Cakes</span>
+    <span class="category-span">Sundae</span>
+    <span class="category-span">Cookies</span>
+  </div>
+</section>
+
+<% sections.forEach(section => { %>
+
+  <%- include('./partials/product-section', { section }) %>
+
+<% }) %>
