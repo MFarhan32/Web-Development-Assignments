@@ -1,0 +1,29 @@
+ <section class="container">
+  <div class="<%= section.className %>">
+
+    <h1 class="products-h1">
+      <%= section.title %>
+    </h1>
+
+    <% if (section.banner) { %>
+      <div class="container-imgdiv">
+        <img
+          class="<%= section.bannerClass || 'container-img' %>"
+          src="/images/<%= section.banner %>"
+          alt="<%= section.title %>"
+        />
+      </div>
+    <% } %>
+
+    <div class="<%= section.productsClass %>">
+
+      <% section.products.forEach(product => { %>
+
+        <%- include('./product-card', { product }) %>
+
+      <% }) %>
+
+    </div>
+
+  </div>
+</section>
