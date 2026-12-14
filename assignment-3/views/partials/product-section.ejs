@@ -1,4 +1,4 @@
- <section class="container">
+<section class="container" id="<%= section.category %>">
   <div class="<%= section.className %>">
 
     <h1 class="products-h1">
@@ -15,15 +15,6 @@
       </div>
     <% } %>
 
-    <div class="<%= section.productsClass %>">
-
-      <% section.products.forEach(product => { %>
-
-        <%- include('./product-card', { product }) %>
-
-      <% }) %>
-
-    </div>
-
+    <div class="<%= section.productsClass %>" id="<%= section.category %>Grid"></div>
   </div>
 </section>

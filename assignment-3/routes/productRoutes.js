@@ -1,7 +1,7 @@
 const express = require("express");
 const router = express.Router();
 
-const products = require("../data/products");
+const products = require("../public/products.json");
 
 
 router.get("/", (req, res) => {
@@ -13,7 +13,7 @@ router.get("/", (req, res) => {
       productsClass: "cake-products",
       banner: "cakes.png",
       bannerClass: "container-img",
-      products: products.cakes
+      category: "cakes"
     },
 
     {
@@ -22,20 +22,24 @@ router.get("/", (req, res) => {
       productsClass: "sundae-products",
       banner: "Sundae.jpg",
       bannerClass: "rounded-3xl",
-      products: products.sundaes
+      category: "sundaes"
     },
 
     {
       title: "Cookies",
       className: "cookies",
       productsClass: "cookies-products",
-      products: products.cookies
+      category: "cookies"
     }
   ];
 
   res.render("index", { sections });
 });
 
+
+router.get(["/cart", "/cart.html"], (req, res) => {
+  res.render("cart");
+});
 
 router.get("/product/:id", (req, res) => {
   const id = Number(req.params.id);

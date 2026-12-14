@@ -3,7 +3,7 @@
     <img src="/images/<%= product.image %>" alt="<%= product.name %>" />
   </div>
   <div class="pro-details">
-    <h2 class="cart-h2"><%= product.name %></h2>
+    <h2 id="productName" class="cart-h2"><%= product.name %></h2>
 
     <h3 class="cart-h3">Rs. <%= product.price.toLocaleString() %>.00</h3>
 
@@ -23,22 +23,27 @@
 
     <div class="lower-cart">
       <div class="add-remove-div">
-        <button class="button-add-remove">-</button>
+        <button class="button-add-remove" id="minus">-</button>
         <input
           class="items-number"
-          type="number"
-          min="0"
+          type="number" readonly
+          min="1"
           value="1"
-          name=""
-          id=""
+          name="quantity"
+          id="quantity"
         />
-        <button class="button-add-remove">+</button>
+        <button class="button-add-remove" id="plus">+</button>
       </div>
 
       <div class="price-button">
-        <div class="total-price">Rs. 0.00</div>
-        <div class="cart-button">Add to Cart</div>
+        <div class="total-price" id="totalPrice">Rs. <%= product.price.toLocaleString() %>.00</div>
+        <button class="cart-button" id="addButton">Add to Cart</button>
+        <input type="hidden" id="productId" value="<%= product.id %>" />
+        <input type="hidden" id="imageName" value="<%= product.image %>" />
+        <input type="hidden" id="productPrice" value="<%= product.price %>" />
       </div>
     </div>
   </div>
 </div>
+
+<script src="/js/product.js" defer></script>
