@@ -1,0 +1,35 @@
+<div class="shopping-cart">
+  <section class="cart-panel">
+    <h1 class="cart-heading">Your cart</h1>
+    <p id="emptyCart">Your cart is empty.</p>
+    <div id="cartItems"></div>
+    <div class="cart-summary">
+      <a href="/">Continue shopping</a>
+      <strong id="cartTotal"></strong>
+    </div>
+  </section>
+
+  <form id="checkoutForm" class="cart-panel" novalidate hidden>
+    <h2 class="cart-heading">Checkout</h2>
+
+    <label for="fullName">Full name</label>
+    <input id="fullName" autocomplete="name" required />
+    <p class="error" id="nameError"></p>
+
+    <label for="email">Email</label>
+    <input type="email" id="email" required />
+    <p class="error" id="emailError"></p>
+
+    <label for="phone">Mobile number</label>
+    <input type="tel" id="phone" placeholder="03001234567" required />
+    <p class="error" id="phoneError"></p>
+
+    <label for="address">Delivery address</label>
+    <textarea id="address" rows="3" required></textarea>
+    <p class="error" id="addressError"></p>
+
+    <button class="product-btn" type="submit">Place Order</button>
+  </form>
+</div>
+
+<script src="/js/checkout.js" defer></script>

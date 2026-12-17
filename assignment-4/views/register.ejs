@@ -1,0 +1,16 @@
+<div class="shopping-cart">
+  <form class="cart-panel" id="accountForm" action="/api/auth/register" method="POST">
+    <h1 class="cart-heading">Create Account</h1>
+    <label for="name">Name</label>
+    <input id="name" name="name" required />
+    <label for="email">Email</label>
+    <input id="email" type="email" name="email" required />
+    <label for="password">Password</label>
+    <input id="password" type="password" name="password" required />
+    <p class="error" id="accountError"></p>
+    <button class="product-btn" type="submit">Create Account</button>
+    <div class="cart-summary"><a href="/login">Login</a></div>
+  </form>
+</div>
+
+<script src="/js/account.js" defer></script>
