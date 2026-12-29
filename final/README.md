@@ -70,6 +70,7 @@ Compared with the baseline copy of `assignment-2`.
 - `routes/cartRoutes.js` - cart page and add, update, remove, clear
 - `middleware/requestLogger.js` - prints every request
 - `middleware/setLocals.js` - cart count and flash messages for the header
+- `public/js/product.js` - total price on the product page when the quantity changes
 - `views/partials/head.ejs`, `header.ejs`, `footer.ejs`, `product-card.ejs`
 - `views/cart.ejs`, `views/404.ejs`, `views/500.ejs`
 - `.env.example`, `.gitignore`

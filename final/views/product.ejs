@@ -43,13 +43,13 @@
 
           <form class="lower-cart" action="/cart/add/<%= product.id %>" method="POST">
             <div class="add-remove-div">
-              <button class="button-add-remove" type="button" onclick="qty.stepDown()">-</button>
+              <button class="button-add-remove" type="button" id="minus">-</button>
               <input class="items-number" type="number" name="qty" id="qty" min="1" value="1" />
-              <button class="button-add-remove" type="button" onclick="qty.stepUp()">+</button>
+              <button class="button-add-remove" type="button" id="plus">+</button>
             </div>
 
             <div class="price-button">
-              <div class="total-price">Rs. <%= formatPrice(product.price) %></div>
+              <div class="total-price" id="totalPrice" data-price="<%= product.price %>">Rs. <%= formatPrice(product.price) %></div>
               <button class="cart-button" type="submit">Add to Cart</button>
             </div>
           </form>
@@ -58,5 +58,6 @@
     </main>
 
     <%- include("partials/footer") %>
+    <script src="/js/product.js"></script>
   </body>
 </html>
