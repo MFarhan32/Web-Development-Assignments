@@ -988,6 +988,17 @@ section.container {
   color: var(--color-red-700);
   text-decoration-line: underline;
 }
+.cart-count {
+  border-radius: calc(infinity * 1px);
+  background-color: #b09c6d;
+  padding-inline: calc(var(--spacing) * 2);
+  padding-block: calc(var(--spacing) * 0.5);
+  font-size: var(--text-sm);
+  line-height: var(--tw-leading, var(--text-sm--line-height));
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-white);
+}
 @property --tw-font-weight {
   syntax: "*";
   inherits: false;

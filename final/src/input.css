@@ -379,3 +379,7 @@ section.container{
 .remove-btn{
   @apply cursor-pointer text-red-700 underline;
 }
+
+.cart-count{
+  @apply rounded-full bg-[#b09c6d] text-white text-sm font-bold px-2 py-0.5;
+}

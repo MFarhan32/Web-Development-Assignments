@@ -3,6 +3,8 @@ const express = require("express");
 const mongoose = require("mongoose");
 const session = require("express-session");
 const flash = require("connect-flash");
+const requestLogger = require("./middleware/requestLogger");
+const setLocals = require("./middleware/setLocals");
 const productRoutes = require("./routes/productRoutes");
 const cartRoutes = require("./routes/cartRoutes");
 
@@ -19,6 +21,7 @@ app.locals.formatPrice = (price) =>
     maximumFractionDigits: 2
   });
 
+app.use(requestLogger); // first, so that it sees every request
 app.use(express.static("public"));
 app.use(express.urlencoded({ extended: false })); // reads the form data
 
@@ -31,15 +34,7 @@ app.use(
   })
 );
 app.use(flash());
-
-// Flash messages for the header partial
-app.use((req, res, next) => {
-  res.locals.flash = {
-    success: req.flash("success"),
-    error: req.flash("error")
-  };
-  next();
-});
+app.use(setLocals); // after session and flash, before the routes
 
 app.use("/", productRoutes);
 app.use("/cart", cartRoutes);
