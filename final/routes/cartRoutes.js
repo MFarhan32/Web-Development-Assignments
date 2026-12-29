@@ -1,7 +1,7 @@
 const express = require("express");
 const mongoose = require("mongoose");
 const Product = require("../models/Product");
-const { Q } = require("../config");
+const { Q, T, SHIPPING } = require("../config");
 
 const router = express.Router();
 
@@ -18,6 +18,35 @@ function checkLimit(product, qty) {
   if (limit === Q) return `You can have at most ${Q} of ${product.name} in your cart`;
   return `Only ${product.stock} of ${product.name} in stock`;
 }
+
+// GET /cart - cart page with the bill
+router.get("/", async (req, res) => {
+  const cart = req.session.cart || [];
+
+  // One query for all the products of the cart
+  const ids = cart.map((item) => item.productId);
+  const products = await Product.find({ _id: { $in: ids } });
+
+  const items = cart
+    .map((item) => {
+      const product = products.find((product) => product.id === item.productId);
+      return { product, qty: item.qty };
+    })
+    .filter((item) => item.product)
+    .map((item) => ({ ...item, lineTotal: item.product.price * item.qty }));
+
+  const subtotal = items.reduce((sum, item) => sum + item.lineTotal, 0);
+  const shipping = subtotal >= T ? 0 : SHIPPING;
+
+  res.render("cart", {
+    title: "Your Cart",
+    items,
+    subtotal,
+    shipping,
+    total: subtotal + shipping,
+    remaining: T - subtotal
+  });
+});
 
 // POST /cart/add/:id - cards send no quantity, so it is 1 by default
 router.post("/add/:id", async (req, res) => {

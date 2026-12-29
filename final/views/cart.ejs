@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <%- include("partials/head", { title }) %>
+  </head>
+  <body class="body-class">
+    <%- include("partials/header") %>
+
+    <% if (items.length === 0) { %>
+      <main class="message-box">
+        <h1 class="products-h1">Your cart is empty</h1>
+        <p class="message-text">Add something sweet from our menu.</p>
+        <a class="nav-a" href="/">Back to Shop</a>
+      </main>
+    <% } else { %>
+      <main class="cart-page">
+        <h1 class="products-h1">Your Cart</h1>
+
+        <div class="cart-panel">
+          <% items.forEach((item) => { %>
+            <div class="cart-row">
+              <img class="cart-image" src="/images/<%= item.product.image %>" alt="<%= item.product.name %>" />
+
+              <div class="cart-info">
+                <a class="cart-name" href="/products/<%= item.product.id %>"><%= item.product.name %></a>
+                <p class="cart-p">Price: Rs. <%= formatPrice(item.product.price) %></p>
+                <p class="cart-p">Quantity: <%= item.qty %></p>
+              </div>
+
+              <strong class="line-total">Rs. <%= formatPrice(item.lineTotal) %></strong>
+            </div>
+          <% }) %>
+        </div>
+
+        <div class="cart-panel">
+          <div class="bill-row">
+            <span>Subtotal</span>
+            <span>Rs. <%= formatPrice(subtotal) %></span>
+          </div>
+          <div class="bill-row">
+            <span>Shipping</span>
+            <span><%= shipping === 0 ? "Free" : `Rs. ${formatPrice(shipping)}` %></span>
+          </div>
+          <div class="bill-row grand-total">
+            <span>Grand Total</span>
+            <span>Rs. <%= formatPrice(total) %></span>
+          </div>
+
+          <% if (remaining > 0) { %>
+            <p class="shipping-note">Add Rs. <%= formatPrice(remaining) %> more for free shipping</p>
+          <% } %>
+
+          <div class="cart-actions">
+            <a class="nav-a" href="/">Continue Shopping</a>
+          </div>
+        </div>
+      </main>
+    <% } %>
+
+    <%- include("partials/footer") %>
+  </body>
+</html>
