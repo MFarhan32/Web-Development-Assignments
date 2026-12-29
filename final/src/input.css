@@ -349,7 +349,7 @@ section.container{
 }
 
 .line-total{
-  @apply w-32 text-right text-yellow-600;
+  @apply w-32 ml-auto text-right text-yellow-600;
 }
 
 .bill-row{
@@ -366,4 +366,16 @@ section.container{
 
 .cart-actions{
   @apply flex flex-wrap justify-between items-center gap-3 mt-5;
+}
+
+.cart-form{
+  @apply flex items-center gap-2;
+}
+
+.cart-small-btn{
+  @apply cursor-pointer py-1;
+}
+
+.remove-btn{
+  @apply cursor-pointer text-red-700 underline;
 }

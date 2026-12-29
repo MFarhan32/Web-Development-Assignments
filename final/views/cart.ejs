@@ -24,8 +24,16 @@
               <div class="cart-info">
                 <a class="cart-name" href="/products/<%= item.product.id %>"><%= item.product.name %></a>
                 <p class="cart-p">Price: Rs. <%= formatPrice(item.product.price) %></p>
-                <p class="cart-p">Quantity: <%= item.qty %></p>
               </div>
+
+              <form class="cart-form" action="/cart/update/<%= item.product.id %>" method="POST">
+                <input class="items-number" type="number" name="qty" value="<%= item.qty %>" aria-label="Quantity" />
+                <button class="nav-a cart-small-btn" type="submit">Update</button>
+              </form>
+
+              <form action="/cart/remove/<%= item.product.id %>" method="POST">
+                <button class="remove-btn" type="submit">Remove</button>
+              </form>
 
               <strong class="line-total">Rs. <%= formatPrice(item.lineTotal) %></strong>
             </div>
@@ -52,6 +60,9 @@
 
           <div class="cart-actions">
             <a class="nav-a" href="/">Continue Shopping</a>
+            <form action="/cart/clear" method="POST">
+              <button class="remove-btn" type="submit">Clear cart</button>
+            </form>
           </div>
         </div>
       </main>

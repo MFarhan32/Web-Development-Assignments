@@ -935,6 +935,7 @@ section.container {
   }
 }
 .line-total {
+  margin-left: auto;
   width: calc(var(--spacing) * 32);
   text-align: right;
   color: var(--color-yellow-600);
@@ -972,6 +973,20 @@ section.container {
   align-items: center;
   justify-content: space-between;
   gap: calc(var(--spacing) * 3);
+}
+.cart-form {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
+}
+.cart-small-btn {
+  cursor: pointer;
+  padding-block: var(--spacing);
+}
+.remove-btn {
+  cursor: pointer;
+  color: var(--color-red-700);
+  text-decoration-line: underline;
 }
 @property --tw-font-weight {
   syntax: "*";
