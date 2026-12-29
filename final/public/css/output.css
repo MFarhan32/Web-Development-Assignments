@@ -1,5 +1,4 @@
 /*! tailwindcss v4.3.3 | MIT License | https://tailwindcss.com */
-@import url('https://googleapis.com');
 @layer properties;
 @layer theme, base, components, utilities;
 @layer theme {
@@ -240,7 +239,8 @@
 }
 .links {
   display: none;
-  width: calc(var(--spacing) * 30);
+  width: calc(var(--spacing) * 20);
+  align-items: center;
   justify-content: space-around;
   @media (width >= 48rem) {
     display: flex;
@@ -773,6 +773,16 @@
   --tw-font-weight: var(--font-weight-bold);
   font-weight: var(--font-weight-bold);
   color: var(--color-white);
+}
+.header-nav {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+}
+.cart-link {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 2);
 }
 @property --tw-font-weight {
   syntax: "*";

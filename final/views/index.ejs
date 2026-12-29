@@ -1,64 +1,21 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Layers Menu | Online Shopping</title>
-    <link rel="icon" type="image/png" href="src/titlelogo.jpg" />
-    <link href="./output.css" rel="stylesheet" />
+    <%- include("partials/head", { title }) %>
   </head>
   <body class="body-class">
-    <header class="header-class">
-      <div>
-        <img id="LogoImage" src="src/name.png" alt="Layers" />
-      </div>
+    <%- include("partials/header") %>
 
-      <div>
-        <nav>
-          <div id="hamburger-div">
-            <button id="hamburger-button">
-              <img src="src/hamburger.svg" alt="Hamburger" />
-            </button>
-          </div>
-
-          <ul class="links">
-            <a href="">
-              <li>
-                <img
-                  class="nav-images"
-                  src="src/searchbar.png"
-                  alt="SearchIcon"
-                />
-              </li>
-            </a>
-            <a href="">
-              <li>
-                <img
-                  class="nav-images"
-                  src="src/profile.png"
-                  alt="ProfileIcon"
-                />
-              </li>
-            </a>
-            <a href="">
-              <li>
-                <img class="nav-images" src="src/cart.png" alt="CartIcon" />
-              </li>
-            </a>
-          </ul>
-        </nav>
-      </div>
-    </header>
-    <section id="advertisement-section" id="advertisement">
+    <section id="advertisement-section">
       <div id="advertisement-box">
         <div class="sign-images">
-          <img src="src/lessThan.svg" alt="" />
+          <img src="/images/lessThan.svg" alt="" />
         </div>
         <div id="adver-img-div">
-          <img id="adver-img" src="src/cakes.png" alt="" />
+          <img id="adver-img" src="/images/cakes.png" alt="" />
         </div>
         <div class="sign-images">
-          <img src="src/greaterThan.svg" alt="" />
+          <img src="/images/greaterThan.svg" alt="" />
         </div>
       </div>
     </section>
@@ -75,13 +32,13 @@
       <div class="cake">
         <h1 class="products-h1">Cakes</h1>
         <div class="container-imgdiv">
-          <img class="container-img" src="src/cakes.png" alt="" />
+          <img class="container-img" src="/images/cakes.png" alt="" />
         </div>
         <div class="cake-products">
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Mousse.jpg" alt="" />
+                <img class="product-img" src="/images/Mousse.jpg" alt="" />
               </div>
               <h2 class="product-h2">Mousse</h2>
               <p class="product-p">
@@ -92,10 +49,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/FerreroClassic.jpg" alt="" />
+                <img class="product-img" src="/images/FerreroClassic.jpg" alt="" />
               </div>
               <h2 class="product-h2">Ferrero Classic</h2>
               <p class="product-p">
@@ -107,10 +64,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Nutella.jpg" alt="" />
+                <img class="product-img" src="/images/Nutella.jpg" alt="" />
               </div>
               <h2 class="product-h2">Nutella</h2>
               <p class="product-p">
@@ -121,10 +78,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Heaven.jpg" alt="" />
+                <img class="product-img" src="/images/Heaven.jpg" alt="" />
               </div>
               <h2 class="product-h2">Heaven</h2>
               <p class="product-p">
@@ -136,10 +93,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/GermanFudge.jpg" alt="" />
+                <img class="product-img" src="/images/GermanFudge.jpg" alt="" />
               </div>
               <h2 class="product-h2">German Fudge</h2>
               <p class="product-p">
@@ -151,10 +108,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/LotusThreeMilk.jpg" alt="" />
+                <img class="product-img" src="/images/LotusThreeMilk.jpg" alt="" />
               </div>
               <h2 class="product-h2">Lotus Three Milk</h2>
               <p class="product-p">
@@ -167,10 +124,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Parisian7Layers.jpg" alt="" />
+                <img class="product-img" src="/images/Parisian7Layers.jpg" alt="" />
               </div>
               <h2 class="product-h2">Parisian 7 Layers</h2>
               <p class="product-p">
@@ -183,10 +140,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Coffee.jpg" alt="" />
+                <img class="product-img" src="/images/Coffee.jpg" alt="" />
               </div>
               <h2 class="product-h2">Coffee</h2>
               <p class="product-p">
@@ -198,10 +155,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Pistachio3Milk.jpg" alt="" />
+                <img class="product-img" src="/images/Pistachio3Milk.jpg" alt="" />
               </div>
               <h2 class="product-h2">Pistachio Three Milk</h2>
               <p class="product-p">
@@ -213,10 +170,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/ThreeMilk.jpg" alt="" />
+                <img class="product-img" src="/images/ThreeMilk.jpg" alt="" />
               </div>
               <h2 class="product-h2">Three Milk</h2>
               <p class="product-p">
@@ -228,10 +185,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/BelgianMalt.jpg" alt="" />
+                <img class="product-img" src="/images/BelgianMalt.jpg" alt="" />
               </div>
               <h2 class="product-h2">Belgian Malt</h2>
               <p class="product-p">
@@ -242,10 +199,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/MilkyMalt.jpg" alt="" />
+                <img class="product-img" src="/images/MilkyMalt.jpg" alt="" />
               </div>
               <h2 class="product-h2">Milky Malt</h2>
               <p class="product-p">
@@ -257,10 +214,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/DairyMilk.jpg" alt="" />
+                <img class="product-img" src="/images/DairyMilk.jpg" alt="" />
               </div>
               <h2 class="product-h2">Dairy Milk</h2>
               <p class="product-p">
@@ -272,10 +229,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/FerreroROcher.jpg" alt="" />
+                <img class="product-img" src="/images/FerreroROcher.jpg" alt="" />
               </div>
               <h2 class="product-h2">Ferrero Rocher</h2>
               <p class="product-p">
@@ -286,10 +243,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/DubaiDreamCake.jpg" alt="" />
+                <img class="product-img" src="/images/DubaiDreamCake.jpg" alt="" />
               </div>
               <h2 class="product-h2">Dubai Dreamcake</h2>
               <p class="product-p">
@@ -301,10 +258,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Hershey'sCake.jpg" alt="" />
+                <img class="product-img" src="/images/Hershey'sCake.jpg" alt="" />
               </div>
               <h2 class="product-h2">Hershey's Cake</h2>
               <p class="product-p">
@@ -316,10 +273,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/Pisrachio.jpg" alt="" />
+                <img class="product-img" src="/images/Pisrachio.jpg" alt="" />
               </div>
               <h2 class="product-h2">Pistachio</h2>
               <p class="product-p">
@@ -338,13 +295,13 @@
       <div class="sundaes">
         <h1 class="products-h1">Sundaes</h1>
         <div class="container-imgdiv">
-          <img class="rounded-3xl" src="src/Sundae.jpg" alt="" />
+          <img class="rounded-3xl" src="/images/Sundae.jpg" alt="" />
         </div>
         <div class="sundae-products">
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae1.jpg" alt="" />
+                <img class="product-img" src="/images/sundae1.jpg" alt="" />
               </div>
               <h2 class="product-h2">Lotus</h2>
               <p class="product-p">
@@ -356,10 +313,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae2.jpg" alt="" />
+                <img class="product-img" src="/images/sundae2.jpg" alt="" />
               </div>
               <h2 class="product-h2">Tres Berry Leches</h2>
               <p class="product-p">
@@ -371,10 +328,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae3.jpg" alt="" />
+                <img class="product-img" src="/images/sundae3.jpg" alt="" />
               </div>
               <h2 class="product-h2">Lotus Three Milk</h2>
               <p class="product-p">
@@ -387,10 +344,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae4.jpg" alt="" />
+                <img class="product-img" src="/images/sundae4.jpg" alt="" />
               </div>
               <h2 class="product-h2">Three Milk</h2>
               <p class="product-p">
@@ -402,10 +359,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae5.jpg" alt="" />
+                <img class="product-img" src="/images/sundae5.jpg" alt="" />
               </div>
               <h2 class="product-h2">Galaxy</h2>
               <p class="product-p">
@@ -417,10 +374,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/sundae6.jpg" alt="" />
+                <img class="product-img" src="/images/sundae6.jpg" alt="" />
               </div>
               <h2 class="product-h2">Nutella</h2>
               <p class="product-p">
@@ -440,10 +397,10 @@
         <h1 class="products-h1">Cookies</h1>
 
         <div class="cookies-products">
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/cookie1.jpg" alt="" />
+                <img class="product-img" src="/images/cookie1.jpg" alt="" />
               </div>
               <h2 class="product-h2">Red Velvet</h2>
               <p class="product-p">
@@ -455,10 +412,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/cookieNone.jpg" alt="" />
+                <img class="product-img" src="/images/cookieNone.jpg" alt="" />
               </div>
               <h2 class="product-h2">Triple Chocolate</h2>
               <p class="product-p">
@@ -470,10 +427,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/cookie3.jpg" alt="" />
+                <img class="product-img" src="/images/cookie3.jpg" alt="" />
               </div>
               <h2 class="product-h2">Double Chocolate</h2>
               <p class="product-p">
@@ -486,10 +443,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/cookieNone.jpg" alt="" />
+                <img class="product-img" src="/images/cookieNone.jpg" alt="" />
               </div>
               <h2 class="product-h2">Nutella Filled Cookie</h2>
               <p class="product-p">
@@ -501,10 +458,10 @@
             </div>
           </a>
 
-          <a href="product.html">
+          <a href="/products/1">
             <div class="product">
               <div>
-                <img class="product-img" src="src/cookie5.jpg" alt="" />
+                <img class="product-img" src="/images/cookie5.jpg" alt="" />
               </div>
               <h2 class="product-h2">Chocolate Marble</h2>
               <p class="product-p">
@@ -519,64 +476,6 @@
       </div>
     </section>
 
-    <footer class="container">
-      <div class="upper-portion">
-        <div class="image-contact">
-          <div class="just-flex">
-            <div class="image-contact-div">
-              <img
-                class="image-width"
-                src="src/footerImage.png"
-                alt="Footer Image"
-              />
-            </div>
-
-            <div id="contact">
-              <h4 class="contact-h4">Layers</h4>
-
-              <div class="just-flex">
-                <img class="width-image" src="src/phone.svg" alt="" />
-                <span class="contact-span">+9242111529377</span>
-              </div>
-
-              <div class="address flex">
-                <img class="width-image" src="src/location.svg" alt="" />
-                <span class="contact-span"
-                  >Layers - Johar Town R1 Block, Shop No.40, R near Shadiwal
-                  Chowk, Johar Town R1 Block, Lahore</span
-                >
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="timings column-1">
-          <h4 class="timing-h4">Our Timings</h4>
-          <div class="time-div1">
-            <span class="footer-font">Monday - Thursday</span>
-            <span class="time-span">11:00 AM - 11:59 PM</span>
-          </div>
-          <div class="time-div2">
-            <span class="footer-font">Friday</span>
-            <div>
-              <div class="time-span">11:00 AM - 01:30 PM</div>
-              <div class="time-span">02:30 PM - 11:59 PM</div>
-            </div>
-          </div>
-
-          <div class="time-div3">
-            <span class="footer-font">Saturday - Sunday</span>
-            <span class="time-span">11:00 AM - 11:59 PM</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="terms-privacy">
-        <a class="a-style" href="#">Terms and Conditons</a>
-        <a class="a-style" href="#">Privacy Policy</a>
-      </div>
-
-      <div class="empty-div"></div>
-      <div id="copyright">&copy 2026 Powered by Farhan</div>
-    </footer>
+    <%- include("partials/footer") %>
   </body>
 </html>
