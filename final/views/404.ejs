@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <%- include("partials/head", { title }) %>
+  </head>
+  <body class="body-class">
+    <%- include("partials/header") %>
+
+    <main class="message-box">
+      <p class="message-code">404</p>
+      <h1 class="products-h1"><%= title %></h1>
+      <p class="message-text"><%= message %></p>
+      <a class="nav-a" href="/">Back to Menu</a>
+    </main>
+
+    <%- include("partials/footer") %>
+  </body>
+</html>

@@ -8,8 +8,10 @@
       "Segoe UI Symbol", "Noto Color Emoji";
     --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
       "Courier New", monospace;
+    --color-red-700: oklch(50.5% 0.213 27.518);
     --color-yellow-600: oklch(68.1% 0.162 75.834);
     --color-yellow-700: oklch(55.4% 0.135 66.442);
+    --color-green-700: oklch(52.7% 0.154 150.069);
     --color-gray-50: oklch(98.5% 0.002 247.839);
     --color-gray-100: oklch(96.7% 0.003 264.542);
     --color-gray-200: oklch(92.8% 0.006 264.531);
@@ -22,6 +24,7 @@
     --color-black: #000;
     --color-white: #fff;
     --spacing: 0.25rem;
+    --container-2xl: 42rem;
     --text-sm: 0.875rem;
     --text-sm--line-height: calc(1.25 / 0.875);
     --text-lg: 1.125rem;
@@ -34,6 +37,8 @@
     --text-3xl--line-height: calc(2.25 / 1.875);
     --text-4xl: 2.25rem;
     --text-4xl--line-height: calc(2.5 / 2.25);
+    --text-7xl: 4.5rem;
+    --text-7xl--line-height: 1;
     --font-weight-semibold: 600;
     --font-weight-bold: 700;
     --font-weight-extrabold: 800;
@@ -214,9 +219,6 @@
   }
   .flex {
     display: flex;
-  }
-  .rounded-3xl {
-    border-radius: var(--radius-3xl);
   }
 }
 .body-class {
@@ -783,6 +785,67 @@
   display: flex;
   align-items: center;
   gap: calc(var(--spacing) * 2);
+}
+section.container {
+  scroll-margin-top: calc(var(--spacing) * 36);
+}
+.product-link {
+  flex: 1;
+}
+.product-btn {
+  cursor: pointer;
+  padding-inline: calc(var(--spacing) * 4);
+}
+.message-box {
+  margin-inline: auto;
+  margin-top: calc(var(--spacing) * 4);
+  max-width: var(--container-2xl);
+  border-radius: var(--radius-3xl);
+  background-color: var(--color-white);
+  padding: calc(var(--spacing) * 8);
+  text-align: center;
+  @media (width >= 48rem) {
+    margin-top: calc(var(--spacing) * 8);
+  }
+  @media (width >= 48rem) {
+    padding: calc(var(--spacing) * 14);
+  }
+}
+.message-code {
+  margin-bottom: calc(var(--spacing) * 4);
+  font-family: var(--font-poppins);
+  font-size: var(--text-7xl);
+  line-height: var(--tw-leading, var(--text-7xl--line-height));
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: #b09c6d;
+}
+.message-text {
+  margin-bottom: calc(var(--spacing) * 8);
+  font-size: var(--text-lg);
+  line-height: var(--tw-leading, var(--text-lg--line-height));
+  color: var(--color-gray-600);
+}
+.no-products {
+  margin-inline: auto;
+  margin-top: calc(var(--spacing) * 8);
+  max-width: var(--container-2xl);
+  border-radius: var(--radius-3xl);
+  background-color: var(--color-white);
+  padding: calc(var(--spacing) * 10);
+  text-align: center;
+}
+.in-stock {
+  margin-top: calc(var(--spacing) * 3);
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-green-700);
+}
+.out-of-stock {
+  margin-top: calc(var(--spacing) * 3);
+  --tw-font-weight: var(--font-weight-bold);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-red-700);
 }
 @property --tw-font-weight {
   syntax: "*";

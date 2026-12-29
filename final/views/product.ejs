@@ -8,22 +8,26 @@
 
     <nav id="product-nav">
       <a class="nav-a" href="/">Home</a>
-      <a class="nav-a" href="/">Back to Menu</a>
+      <a class="nav-a" href="/#<%= product.category %>">Back to Menu</a>
     </nav>
 
     <main>
       <div class="product-container">
         <div class="product-image">
-          <img src="/images/Mousse.jpg" alt="Cake Image" />
+          <img src="/images/<%= product.image %>" alt="<%= product.name %>" />
         </div>
-        <div
-          class="pro-details"
-        >
-          <h2 class="cart-h2">Mousse</h2>
-          <h3 class="cart-h3">Rs. 2400.00</h3>
-          <p class="cart-p">
-            The Lightest Chocolate Cake in Town! (Approximately 2.5 LBS)
-          </p>
+
+        <div class="pro-details">
+          <h2 class="cart-h2"><%= product.name %></h2>
+          <h3 class="cart-h3">Rs. <%= formatPrice(product.price) %></h3>
+          <p class="cart-p"><%= product.description %></p>
+          <p class="cart-p">Category: <%= product.category %></p>
+
+          <% if (product.stock > 0) { %>
+            <p class="in-stock">In stock</p>
+          <% } else { %>
+            <p class="out-of-stock">Out of stock</p>
+          <% } %>
 
           <div class="instruction">
             <div class="instruction-box">Instructions</div>
@@ -37,18 +41,16 @@
             </div>
           </div>
 
-          
           <div class="lower-cart">
-            <div class="add-remove-div ">
-                <button class="button-add-remove">-</button>
-                <input class="items-number" type="number" min="0" value="1" name="" id="">
-                <button class="button-add-remove">+</button>
+            <div class="add-remove-div">
+              <button class="button-add-remove">-</button>
+              <input class="items-number" type="number" min="1" value="1" />
+              <button class="button-add-remove">+</button>
             </div>
 
             <div class="price-button">
-                <div class="total-price">Rs. 0.00</div>
-                <div class="cart-button">Add to Cart</div>
-        
+              <div class="total-price">Rs. <%= formatPrice(product.price) %></div>
+              <button class="cart-button">Add to Cart</button>
             </div>
           </div>
         </div>

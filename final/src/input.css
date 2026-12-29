@@ -275,3 +275,39 @@
 .cart-link{
   @apply flex items-center gap-2;
 }
+
+section.container{
+  @apply scroll-mt-36;
+}
+
+.product-link{
+  @apply flex-1;
+}
+
+.product-btn{
+  @apply cursor-pointer px-4;
+}
+
+.message-box{
+  @apply bg-white rounded-3xl max-w-2xl mx-auto mt-4 md:mt-8 p-8 md:p-14 text-center;
+}
+
+.message-code{
+  @apply font-poppins font-bold text-7xl text-[#b09c6d] mb-4;
+}
+
+.message-text{
+  @apply text-gray-600 text-lg mb-8;
+}
+
+.no-products{
+  @apply text-center bg-white rounded-3xl max-w-2xl mx-auto mt-8 p-10;
+}
+
+.in-stock{
+  @apply mt-3 font-bold text-green-700;
+}
+
+.out-of-stock{
+  @apply mt-3 font-bold text-red-700;
+}
