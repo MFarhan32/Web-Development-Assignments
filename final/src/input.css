@@ -311,3 +311,15 @@ section.container{
 .out-of-stock{
   @apply mt-3 font-bold text-red-700;
 }
+
+.flash{
+  @apply max-w-2xl mx-auto my-4 px-5 py-3 rounded-2xl text-center font-bold;
+}
+
+.flash-success{
+  @apply bg-green-100 text-green-800;
+}
+
+.flash-error{
+  @apply bg-red-100 text-red-800;
+}

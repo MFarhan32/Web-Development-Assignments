@@ -28,3 +28,12 @@
     </a>
   </nav>
 </header>
+
+<% if (locals.flash) { %>
+  <% flash.success.forEach((message) => { %>
+    <p class="flash flash-success"><%= message %></p>
+  <% }) %>
+  <% flash.error.forEach((message) => { %>
+    <p class="flash flash-error"><%= message %></p>
+  <% }) %>
+<% } %>

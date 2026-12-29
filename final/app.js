@@ -1,7 +1,10 @@
 require("dotenv").config();
 const express = require("express");
 const mongoose = require("mongoose");
+const session = require("express-session");
+const flash = require("connect-flash");
 const productRoutes = require("./routes/productRoutes");
+const cartRoutes = require("./routes/cartRoutes");
 
 const app = express();
 const port = process.env.PORT || 3000;
@@ -17,8 +20,29 @@ app.locals.formatPrice = (price) =>
   });
 
 app.use(express.static("public"));
+app.use(express.urlencoded({ extended: false })); // reads the form data
+
+app.use(
+  session({
+    secret: process.env.SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: { httpOnly: true, sameSite: "lax", maxAge: 60 * 60 * 1000 } // 1 hour
+  })
+);
+app.use(flash());
+
+// Flash messages for the header partial
+app.use((req, res, next) => {
+  res.locals.flash = {
+    success: req.flash("success"),
+    error: req.flash("error")
+  };
+  next();
+});
 
 app.use("/", productRoutes);
+app.use("/cart", cartRoutes);
 
 // No route matched, so the page does not exist
 app.use((req, res) => {
@@ -33,6 +57,11 @@ app.use((err, req, res, next) => {
   console.error(err);
   res.status(500).render("500");
 });
+
+if (!process.env.SESSION_SECRET) {
+  console.error("SESSION_SECRET is missing in .env.");
+  process.exit(1);
+}
 
 // Connect to the database first, then start the server
 mongoose
